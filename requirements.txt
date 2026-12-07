@@ -1,0 +1,9 @@
+# Core (selectors + paired statistics)
+torch>=2.4
+numpy>=1.26
+pandas>=2.0
+Pillow>=10.0
+
+# FPS reference rollout only
+transformers>=4.50
+# vizdoom>=1.2.3  # optional, needed only for eval/fps/game_rollout.py
