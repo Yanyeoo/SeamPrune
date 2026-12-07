@@ -39,7 +39,5 @@ licenses.
 ## Not reproducible from this repository
 
 The three-game firing-benchmark driver, the real-time closed-loop driver and
-the training stack are not released. `protocol/FPS_BENCHMARK.md` lists the
-runtime fields that still need to be described before the real-time inference
-path can be reproduced; `protocol/PAIRED_EVAL.md` gives the full paired-evaluation
-protocol used for every number in the paper.
+the training stack are not released. `protocol/PAIRED_EVAL.md` gives the full
+paired-evaluation protocol used for every number in the paper.
