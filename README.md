@@ -6,7 +6,7 @@
 
 <div align="center" style="line-height: 1.4; font-size:16px; margin-top: 30px;">
   <a href="https://yanyeoo.github.io/" target="_blank" style="margin: 2px;">🌐 Project Page</a> |
-  <a href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" style="margin: 2px;">📄 Technical Report</a> |
+  <a href="https://arxiv.org/abs/2612.25979" target="_blank" style="margin: 2px;">📄 Technical Report</a> |
   <a href="https://github.com/Yanyeoo/SeamPrune" target="_blank" style="margin: 2px;">🐙 GitHub</a> |
   <a href="./LICENSE" style="margin: 2px;">📄 License: MIT</a>
 </div>
@@ -36,7 +36,7 @@ selection failure.
 ## How to Use
 
 - The project page with demos and figures: https://yanyeoo.github.io/
-- The technical report: https://arxiv.org/abs/XXXX.XXXXX
+- The technical report: https://arxiv.org/abs/2612.25979
 - The inference-time selectors and the paired-evaluation harness live in this repository:
 
 ```bash
@@ -172,7 +172,7 @@ and a Python environment with `navsim`, `torch`, `pandas`, `numpy`, `Pillow`.
   author  = {Jiayan Deng and Zhengnan Deng and Peng Xu and Pei Long and Shaohua Wan},
   journal = {arXiv preprint},
   year    = {2026},
-  eprint  = {XXXX.XXXXX},
+  eprint  = {2612.25979},
   archivePrefix = {arXiv}
 }
 ```
